@@ -1,0 +1,6 @@
+{
+  "name": "Healing Reiki by Steve Murray",
+  "description": "Explore Steve Murray's Reiki books, DVDs, CDs, self-paced certification courses, private healing sessions, and psychic readings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
